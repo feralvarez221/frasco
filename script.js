@@ -97,7 +97,7 @@ function hearts(){
 }
 
 function draw(){
-  if(pos>=RAZONES.length){$('num').textContent='';$('txt').textContent='Ya no quedan papelitos… pero te sigo queriendo por mil razones más.';show();return}
+  if(pos>=RAZONES.length){$('num').textContent='';$('txt').textContent='Ya no quedan papelitos… pero te sigo amando por mil razones más.';show();return}
   jar.classList.remove('shake');void jar.offsetWidth;jar.classList.add('shake');
   const i=order[pos++];save();
   setTimeout(()=>{
