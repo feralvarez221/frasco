@@ -1,0 +1,50 @@
+/*
+VOICE: tierno, íntimo, como una nota escrita a mano.
+IDEA: un frasco de vidrio lleno de papelitos doblados en la mesa de noche.
+PICTURE: el frasco grande al centro; al tocarlo sale un papelito que se desdobla.
+COLOUR and TYPE: rubor rosado de fondo, vino profundo como tinta, papelitos de colores pastel; Caveat para lo escrito a mano, Nunito para lo demás.
+LAYOUT: una sola columna para celular: título, frasco, nota, contador.
+*/
+:root{color-scheme:light dark;
+ --bg:light-dark(#fbe4e8,#2a0f17);
+ --ink:light-dark(#4a1424,#fbe4e8);
+ --soft:light-dark(#9b5466,#d9a5b2);
+ --glass:light-dark(rgba(255,255,255,.45),rgba(255,255,255,.08));
+ --edge:light-dark(rgba(74,20,36,.35),rgba(251,228,232,.35));
+ --paper:#fffaf3;--accent:#e0445f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;
+ display:flex;flex-direction:column;align-items:center;-webkit-tap-highlight-color:transparent}
+main{width:100%;max-width:460px;padding:28px 18px 32px;display:flex;flex-direction:column;align-items:center;gap:6px;flex:1}
+h1{font:700 clamp(36px,10vw,48px)/1.05 Caveat,cursive;margin:0;text-align:center;text-wrap:balance}
+.sub{margin:0;color:var(--soft);font-weight:700;text-align:center}
+.stage{position:relative;width:100%;display:flex;justify-content:center;margin-top:8px}
+#jar{width:min(78vw,300px);height:auto;cursor:pointer;border:0;background:none;padding:0;display:block;touch-action:manipulation}
+#jar:focus-visible{outline:3px solid var(--accent);outline-offset:6px;border-radius:24px}
+#jar svg{width:100%;height:auto;display:block;overflow:visible}
+.shake{animation:shake .5s ease}
+@keyframes shake{0%,100%{transform:rotate(0)}20%{transform:rotate(-6deg)}45%{transform:rotate(5deg)}70%{transform:rotate(-3deg)}}
+.hint{font-weight:800;color:var(--accent);margin:4px 0 0;font-size:17px}
+.count{color:var(--soft);font-size:14px;margin:2px 0 0}
+/* nota */
+.veil{position:fixed;inset:0;background:rgba(42,10,20,.45);display:flex;align-items:center;justify-content:center;padding:20px;
+ opacity:0;pointer-events:none;transition:opacity .25s;z-index:5}
+.veil.on{opacity:1;pointer-events:auto}
+.note{width:min(100%,380px);background:var(--paper);color:#4a1424;border-radius:6px;padding:34px 26px 22px;position:relative;
+ box-shadow:0 18px 40px rgba(42,10,20,.35);transform:translateY(60px) scale(.4) rotate(-8deg);transition:transform .5s cubic-bezier(.2,1.4,.4,1);
+ background-image:repeating-linear-gradient(transparent 0 33px,rgba(224,68,95,.16) 33px 34px);text-align:center}
+.veil.on .note{transform:none}
+.note::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:24px;margin-left:-45px;background:rgba(224,68,95,.35);transform:rotate(-3deg)}
+.num{font:700 15px Nunito,sans-serif;color:#c2566c;margin:0 0 6px}
+.txt{font:600 clamp(26px,7.5vw,32px)/1.15 Caveat,cursive;margin:0 0 18px;text-wrap:balance}
+.firma{font:500 22px Caveat,cursive;color:#9b5466;margin:0 0 18px}
+.btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+button.b{font:800 16px Nunito,sans-serif;min-height:46px;padding:0 20px;border-radius:999px;border:2px solid #4a1424;background:#4a1424;color:#fffaf3;cursor:pointer}
+button.b.alt{background:transparent;color:#4a1424}
+button.b:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.reset{margin-top:auto;padding-top:22px;background:none;border:0;color:var(--soft);font:700 14px Nunito,sans-serif;text-decoration:underline;cursor:pointer;min-height:44px}
+.heart{position:fixed;pointer-events:none;font-size:22px;color:var(--accent);animation:up 1.4s ease-out forwards;z-index:6}
+@keyframes up{to{transform:translateY(-160px) scale(1.4);opacity:0}}
+@media (prefers-reduced-motion:reduce){.shake,.heart{animation:none}.note{transition:none}}

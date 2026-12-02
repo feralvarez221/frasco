@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frasco de razones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <h1 id="titulo">Razones por las que te quiero</h1>
+  <p class="sub" id="sub">Toca el frasco y saca un papelito 💌</p>
+  <div class="stage">
+    <button id="jar" aria-label="Sacar una razón del frasco"></button>
+  </div>
+  <p class="hint" id="hint">Toca el frasco</p>
+  <p class="count" id="count"></p>
+  <button class="reset" id="reset">Volver a llenar el frasco</button>
+</main>
+
+<div class="veil" id="veil" role="dialog" aria-modal="true" aria-labelledby="txt">
+  <div class="note">
+    <p class="num" id="num"></p>
+    <p class="txt" id="txt"></p>
+    <p class="firma" id="firma"></p>
+    <div class="btns">
+      <button class="b" id="otra">Sacar otra</button>
+      <button class="b alt" id="cerrar">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
