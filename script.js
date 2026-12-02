@@ -1,11 +1,10 @@
 {
-/* ====== PERSONALIZA AQUÍ ====== */
-const PARA  = "mi amor";        // cómo le dices
-const FIRMA = "— con amor, tu novia";   // cómo firmas
+const PARA  = "mi princesa";        // cómo le dices
+const FIRMA = "— con amor, fer";   // cómo firmas
 const RAZONES = [
   "Porque tu risa me arregla el día, aunque haya sido el peor.",
   "Por cómo me miras cuando crees que no me doy cuenta.",
-  "Porque contigo hasta ir al súper se siente como una cita.",
+  "por la manera en que me besas",
   "Por tus abrazos, que son mi lugar favorito del mundo.",
   "Porque me escuchas de verdad, incluso cuando hablo de código.",
   "Porque me haces sentir en casa.",
@@ -25,13 +24,13 @@ const RAZONES = [
   "Porque tus mensajes de buenos días me sacan una sonrisa.",
   "Por cómo me tomas de la mano sin decir nada.",
   "Porque me inspiras a ser mejor persona.",
-  "Por tus ojos. Sin más explicación.",
+  "Por tus hermosos ojitos",
   "Porque cuando estoy contigo el tiempo vuela.",
   "Por todo lo que hemos superado juntas.",
   "Porque haces que los días normales se sientan especiales.",
   "Por tu manera de ver el mundo.",
   "Porque eres hermosa por dentro y por fuera.",
-  "Porque elegirte es lo más fácil que hago cada día.",
+  "Porque mi corazon solo late por ti y para ti.",
   "Porque sí. Porque eres tú. Y eso basta."
 ];
 /* ============================== */
